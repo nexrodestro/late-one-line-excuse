@@ -20,6 +20,8 @@ OUTPUT = Path("/output/entry.txt")
 
 
 def main() -> None:
+    # The gate: UTF-8 text of 1 to 140 characters, not only whitespace.
+    assert LINE.strip() and 1 <= len(LINE) <= 140
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(LINE + "\n", encoding="utf-8")
 

@@ -36,6 +36,8 @@ does not exist and writes the same line every run.
   newline (101 characters, 103 bytes), inside the 1–140 character limit and
   not only whitespace.
 - Determinism: two consecutive runs of `python3 -P -s main.py` produce
-  byte-identical output (checked with `sha256sum`).
+  byte-identical output, sha256
+  `78e5e199c8590463693960971017793c133e22ac24d552a3495679f4130fdcf0`
+  (checked with `sha256sum` and `cmp`).
 - The entrypoint runs under the grader's flags (`python3 -P -s main.py`)
   and imports only the standard library (`pathlib`).
